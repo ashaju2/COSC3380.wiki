@@ -18,11 +18,18 @@
      3. Sign in
 ## Database: 
 ### Table:
-#### 1. APPOINTMENT: 
-2. DIAGNOSIS: 
-3. DOCTOR:
-4. LOGIN:
-5. PATIENT:
-6. PRESCRIPTION:
-7. TEST:
-8. TIME_SLOTS:
+#### 1. APPOINTMENT:
+##### a. AppointmentID:
+##### b. Date:
+##### c. PurposeOfVisit:
+##### d. DoctorID:
+##### e. PatientID:
+##### f. TimeSlot:
+##### g. DayLeft:
+#### 2. DIAGNOSIS: 
+#### 3. DOCTOR:
+#### 4. LOGIN:
+#### 5. PATIENT:
+#### 6. PRESCRIPTION:
+#### 7. TEST:
+#### 8. TIME_SLOTS:
